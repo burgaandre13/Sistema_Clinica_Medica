@@ -1,6 +1,6 @@
 # Sistema de Clínica Médica
 
-# Grupo Nº 2
+# Grupo #2
 
 # Integrantes:  
 - André de Jesús  Burga Saldaña
